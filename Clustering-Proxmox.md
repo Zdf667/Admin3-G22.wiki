@@ -1,1 +1,2 @@
-# Lab 2: Guide de Configuration Clustering & SAN
+# Lab 2: Clustering Proxmox Guide  
+**Authors:** 
