@@ -45,7 +45,7 @@ Make the following changes:
 + agentAddress udp:161  
 ```
 ### Set the Read-Only Community  
-Add the following line (replace <IP_LibreNMS> with the LibreNMS container IP):
+Add the following line:
 ```
 rocommunity public <IP_LibreNMS>  
 ```
